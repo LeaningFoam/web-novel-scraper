@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物
+cache/
+failed/
+诊断/
+_diag_cache/
+*.log
+
+# 生成的文件
+*.docx
+!示例成品.docx
+
+# 个人配置（从 .example 复制，别提交）
+设置.json
+网址.txt
+config.json
+python_path.txt
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

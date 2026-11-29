@@ -1,0 +1,36 @@
+{
+  "_comment": "把 url / xpath 换掉就能用于任意站点。先用 --max-chapters 3 试通再全量。",
+
+  "book_name": "书名",
+  "author": "作者",
+
+  "index_url": "https://example.com/book/12345/",
+
+  "_index_page_pattern说明": "目录分多页时填，{n} 会被替换。只有一页就留空字符串",
+  "index_page_pattern": "",
+  "index_page_range": [1, 1],
+
+  "_chapter_xpath说明": "优先用 XPath 精确抓目录里的 a；留空则退化为按正则匹配 href",
+  "chapter_xpath": "",
+  "chapter_href_regex": "(/chapter/[\\w/]+\\.html|/\\d+_\\d+\\.html|/\\d+\\.html)",
+
+  "content_xpath": "//div[@id='content']",
+  "next_page_xpath": "",
+  "next_page_keywords": ["下一页", "下一頁", "下页", "下一节"],
+  "max_pages_per_chapter": 15,
+
+  "referer": "",
+  "cookie": "",
+  "delay": 1.2,
+  "workers": 3,
+  "retries": 3,
+  "timeout": 30,
+  "encoding": "auto",
+
+  "body_font": "宋体",
+  "title_font": "微软雅黑",
+  "body_size": 12,
+  "title_size": 18,
+  "line_spacing": 1.5,
+  "first_line_chars": 200
+}

@@ -1,0 +1,8 @@
+# 换行符策略：.bat 必须是 CRLF，否则 Windows cmd 会解析错乱（这是真实踩过的坑）
+* text=auto
+*.bat text eol=crlf
+*.py  text eol=lf
+*.md  text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.docx binary
